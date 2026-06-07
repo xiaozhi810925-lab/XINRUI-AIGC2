@@ -1,0 +1,1 @@
+# XINRUI-AIGC2
